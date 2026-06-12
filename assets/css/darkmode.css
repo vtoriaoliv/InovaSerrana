@@ -1,0 +1,367 @@
+/* ==========================================
+   DARKMODE.CSS
+   INOVA SERRANA
+========================================== */
+
+body.dark{
+
+    background:#020617;
+    color:#f8fafc;
+
+}
+
+/* HEADER */
+
+body.dark .header{
+
+    background:rgba(15,23,42,.95);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+body.dark .navbar a{
+
+    color:#e2e8f0;
+
+}
+
+body.dark .navbar a:hover{
+
+    color:#60a5fa;
+
+}
+
+body.dark .logo{
+
+    color:#60a5fa;
+
+}
+
+/* BOTÕES */
+
+body.dark .btn-login{
+
+    color:#f8fafc;
+
+}
+
+body.dark .btn-primary{
+
+    background:#2563eb;
+
+}
+
+body.dark .btn-primary:hover{
+
+    background:#3b82f6;
+
+}
+
+body.dark #theme-toggle{
+
+    background:#1e293b;
+    color:white;
+
+}
+
+/* HERO */
+
+body.dark .hero{
+
+    background:
+        radial-gradient(circle at top left,#2563eb,transparent 40%),
+        radial-gradient(circle at bottom right,#4f46e5,transparent 40%),
+        #020617;
+
+}
+
+/* ESTATÍSTICAS */
+
+body.dark .stats{
+
+    background:#0f172a;
+
+}
+
+body.dark .stat-card{
+
+    background:#1e293b;
+
+    color:white;
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,.3);
+
+}
+
+body.dark .stat-card p{
+
+    color:#cbd5e1;
+
+}
+
+/* CATEGORIAS */
+
+body.dark .categories{
+
+    background:#020617;
+
+}
+
+body.dark .category-card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+body.dark .category-card h3{
+
+    color:white;
+
+}
+
+/* CURSOS */
+
+body.dark .courses{
+
+    background:#0f172a;
+
+}
+
+body.dark .course-card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+body.dark .course-content p{
+
+    color:#cbd5e1;
+
+}
+
+body.dark .course-info{
+
+    color:#cbd5e1;
+
+}
+
+/* SOBRE */
+
+body.dark .about{
+
+    background:#020617;
+
+}
+
+body.dark .about-card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+/* FOOTER */
+
+body.dark footer{
+
+    background:#000814;
+
+}
+
+body.dark .social i:hover{
+
+    color:#60a5fa;
+
+}
+
+/* FORMULÁRIOS */
+
+body.dark .form-container{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select{
+
+    background:#0f172a;
+
+    color:white;
+
+    border:1px solid #334155;
+
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder{
+
+    color:#94a3b8;
+
+}
+
+body.dark input:focus,
+body.dark textarea:focus{
+
+    border-color:#60a5fa;
+
+}
+
+/* LOGIN */
+
+body.dark .login-card{
+
+    background:#1e293b;
+
+}
+
+body.dark .login-title{
+
+    color:white;
+
+}
+
+/* CADASTRO */
+
+body.dark .register-card{
+
+    background:#1e293b;
+
+}
+
+/* DASHBOARD */
+
+body.dark .dashboard{
+
+    background:#020617;
+
+}
+
+body.dark .sidebar{
+
+    background:#0f172a;
+
+}
+
+body.dark .sidebar a{
+
+    color:#cbd5e1;
+
+}
+
+body.dark .sidebar a:hover{
+
+    background:#1e293b;
+
+    color:#60a5fa;
+
+}
+
+body.dark .dashboard-card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+body.dark .dashboard-card p{
+
+    color:#cbd5e1;
+
+}
+
+/* PERFIL */
+
+body.dark .profile-card{
+
+    background:#1e293b;
+
+}
+
+body.dark .profile-info{
+
+    color:white;
+
+}
+
+/* CERTIFICADOS */
+
+body.dark .certificate-card{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+/* TABELAS */
+
+body.dark table{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+body.dark th{
+
+    background:#0f172a;
+
+}
+
+body.dark tr{
+
+    border-color:#334155;
+
+}
+
+/* SCROLLBAR */
+
+body.dark::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+body.dark::-webkit-scrollbar-track{
+
+    background:#0f172a;
+
+}
+
+body.dark::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:10px;
+
+}
+
+/* TRANSIÇÕES */
+
+body,
+.header,
+.course-card,
+.category-card,
+.about-card,
+.stat-card,
+footer,
+input,
+textarea,
+.sidebar{
+
+    transition:all .3s ease;
+
+}

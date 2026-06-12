@@ -1,0 +1,521 @@
+/* ==================================================
+   RESPONSIVE.CSS
+   INOVA SERRANA
+================================================== */
+
+
+/* ==========================================
+   TELAS MUITO GRANDES
+========================================== */
+
+@media screen and (min-width:1600px){
+
+    .hero-content{
+        max-width:1200px;
+    }
+
+    .hero h1{
+        font-size:6rem;
+    }
+
+    .container{
+        max-width:1600px;
+    }
+
+}
+
+
+/* ==========================================
+   DESKTOP
+========================================== */
+
+@media screen and (max-width:1400px){
+
+    .header{
+        padding:0 40px;
+    }
+
+    .hero h1{
+        font-size:4rem;
+    }
+
+}
+
+
+/* ==========================================
+   NOTEBOOK
+========================================== */
+
+@media screen and (max-width:1200px){
+
+    .hero h1{
+        font-size:3.5rem;
+    }
+
+    .courses,
+    .categories,
+    .about,
+    .cta{
+        padding:100px 40px;
+    }
+
+}
+
+
+/* ==========================================
+   TABLET GRANDE
+========================================== */
+
+@media screen and (max-width:992px){
+
+    .header{
+        padding:0 25px;
+    }
+
+    .navbar{
+        gap:20px;
+    }
+
+    .hero{
+
+        padding-left:30px;
+        padding-right:30px;
+
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero p{
+        font-size:1.1rem;
+    }
+
+    .stats{
+        padding:60px 30px;
+    }
+
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media screen and (max-width:768px){
+
+    .header{
+
+        height:auto;
+
+        flex-direction:column;
+
+        padding:20px;
+
+        gap:20px;
+
+    }
+
+    .navbar{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .header-actions{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .hero{
+
+        min-height:90vh;
+
+        padding-top:180px;
+
+    }
+
+    .hero h1{
+
+        font-size:2.7rem;
+
+    }
+
+    .hero p{
+
+        font-size:1rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .hero-buttons a{
+
+        width:100%;
+        max-width:320px;
+
+    }
+
+    .section-title h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .categories h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .cta h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .course-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .category-grid{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+/* ==========================================
+   CELULAR GRANDE
+========================================== */
+
+@media screen and (max-width:576px){
+
+    .header{
+
+        padding:15px;
+
+    }
+
+    .logo{
+
+        font-size:1.2rem;
+
+    }
+
+    .logo i{
+
+        font-size:1.5rem;
+
+    }
+
+    .navbar{
+
+        gap:12px;
+
+    }
+
+    .navbar a{
+
+        font-size:.9rem;
+
+    }
+
+    .hero{
+
+        padding-left:20px;
+        padding-right:20px;
+
+    }
+
+    .hero h1{
+
+        font-size:2.2rem;
+
+        line-height:1.2;
+
+    }
+
+    .hero p{
+
+        font-size:.95rem;
+
+    }
+
+    .hero-badge{
+
+        font-size:.85rem;
+
+    }
+
+    .stats{
+
+        padding:40px 20px;
+
+        grid-template-columns:1fr;
+
+    }
+
+    .categories,
+    .courses,
+    .about,
+    .cta{
+
+        padding:80px 20px;
+
+    }
+
+    .category-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .course-image{
+
+        height:180px;
+
+    }
+
+    .course-image i{
+
+        font-size:4rem;
+
+    }
+
+    .course-content{
+
+        padding:20px;
+
+    }
+
+    .course-content h3{
+
+        font-size:1.1rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.9rem;
+
+    }
+
+    .cta h2{
+
+        font-size:1.9rem;
+
+    }
+
+    .footer-logo{
+
+        font-size:1.5rem;
+
+    }
+
+}
+
+
+/* ==========================================
+   CELULAR PEQUENO
+========================================== */
+
+@media screen and (max-width:400px){
+
+    .hero h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero p{
+
+        font-size:.9rem;
+
+    }
+
+    .btn-primary,
+    .btn-outline{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .course-info{
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+}
+
+
+/* ==========================================
+   MENU MOBILE FUTURO
+========================================== */
+
+.mobile-menu{
+
+    display:none;
+
+}
+
+@media screen and (max-width:768px){
+
+    .mobile-menu{
+
+        display:flex;
+
+        align-items:center;
+        justify-content:center;
+
+        width:45px;
+        height:45px;
+
+        border:none;
+
+        border-radius:10px;
+
+        background:#2563eb;
+
+        color:white;
+
+        font-size:1.2rem;
+
+        cursor:pointer;
+
+    }
+
+}
+
+
+/* ==========================================
+   DASHBOARD RESPONSIVO
+========================================== */
+
+@media screen and (max-width:992px){
+
+    .dashboard{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sidebar{
+
+        width:100%;
+
+        position:relative;
+
+        height:auto;
+
+    }
+
+}
+
+
+@media screen and (max-width:768px){
+
+    .dashboard-cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+/* ==========================================
+   TABELAS
+========================================== */
+
+@media screen and (max-width:768px){
+
+    table{
+
+        display:block;
+
+        overflow-x:auto;
+
+        white-space:nowrap;
+
+    }
+
+}
+
+
+/* ==========================================
+   FORMULÁRIOS
+========================================== */
+
+@media screen and (max-width:576px){
+
+    .form-container{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+}
+
+
+/* ==========================================
+   CERTIFICADOS
+========================================== */
+
+@media screen and (max-width:768px){
+
+    .certificate-card{
+
+        flex-direction:column;
+
+    }
+
+}
+
+
+/* ==========================================
+   PERFIL
+========================================== */
+
+@media screen and (max-width:768px){
+
+    .profile-container{
+
+        flex-direction:column;
+
+    }
+
+}
+
+
+/* ==========================================
+   FIM RESPONSIVIDADE
+========================================== */
