@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inova Serrana | Entrar</title>
+
+    <link rel="stylesheet" href="assets/css/dist.css">
+    <link rel="stylesheet" href="assets/css/cadastro.css">
+    <link rel="stylesheet" href="assets/css/darkmode.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="assets/imagens/Inova_100X150_260614_115255.pdf.png" alt="Inova Serrana" class="logo-img">
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Início</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="theme-toggle" class="btn-theme-toggle" title="Alternar tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="login.html" class="btn-login active">Entrar</a>
+            <a href="cadastro.html" class="btn-primary">Criar Conta</a>
+        </div>
+    </header>
+
+    <section class="auth-section">
+        <div class="blur-blob blob-left"></div>
+        <div class="blur-blob blob-right"></div>
+
+        <div class="auth-container">
+            <div class="auth-card login-card">
+                <div class="auth-header">
+                    <h1 class="login-title">Bem-vindo de volta</h1>
+                    <p>Acesse sua conta e continue aprendendo com os melhores cursos de tecnologia.</p>
+                </div>
+
+                <form id="login-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="senha" placeholder="Digite sua senha" minlength="6" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-block">Entrar</button>
+                </form>
+
+                <div class="auth-footer">
+                    <p>Não possui uma conta? <a href="cadastro.html">Crie sua conta gratuita</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Inova Serrana</div>
+        <p>Transformando conhecimento em oportunidades.</p>
+        <div class="social">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+        <p class="copyright">© 2026 Inova Serrana</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+
+</html>

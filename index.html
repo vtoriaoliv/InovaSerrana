@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Inova Serrana | Educação que Transforma</title>
-
+    
+    <link rel="stylesheet" href="assets/css/dist.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/darkmode.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
@@ -16,314 +17,270 @@
 
 <body>
 
-    <!-- HEADER -->
-
     <header class="header">
-
-        <div class="logo">
-            <i class="fa-solid fa-graduation-cap"></i>
-            <span>Inova Serrana</span>
-        </div>
+        <a href="index.html" class="logo">
+            <img src="assets/imagens/Inova_100X150_260614_115255.pdf.png" alt="Inova Serrana" class="logo-img">
+        </a>
 
         <nav class="navbar">
-
             <a href="index.html">Início</a>
             <a href="cursos.html">Cursos</a>
             <a href="sobre.html">Sobre</a>
             <a href="contato.html">Contato</a>
-
         </nav>
 
         <div class="header-actions">
+           <button id="theme-toggle" class="btn-theme-toggle">
+               <i class="fa-solid fa-moon"></i>
+           </button>
 
-            <button id="theme-toggle">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-
-            <a href="login.html" class="btn-login">
-                Entrar
-            </a>
-
-            <a href="cadastro.html" class="btn-primary">
-                Criar Conta
-            </a>
-
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-primary">Criar Conta</a>
         </div>
-
     </header>
 
-    <!-- HERO -->
-
     <section class="hero">
+        <canvas id="smoke-canvas"></canvas>
 
         <div class="hero-content">
-
             <span class="hero-badge">
                 🚀 Plataforma Gratuita de Capacitação
             </span>
 
-            <h1>
-                Transformando conhecimento em oportunidades.
-            </h1>
+            <h1>Transformando conhecimento em oportunidades.</h1>
 
             <p>
-                Aprenda programação, tecnologia,
-                inteligência artificial, design,
-                negócios e muito mais.
+                Aprenda programação, tecnologia, inteligência artificial, 
+                design, negócios e muito mais.
             </p>
 
             <div class="hero-buttons">
+                <a href="cadastro.html" class="btn-primary">Começar Agora</a>
+                <a href="cursos.html" class="btn-outline">Explorar Cursos</a>
+            </div>
+        </div>
+    </section>
 
-                <a href="cadastro.html" class="btn-primary">
-                    Começar Agora
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card group-card">
+                <div class="stat-card-header">
+                    <div class="stat-icon-wrapper icon-blue">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <span class="stat-badge">Comunidade</span>
+                </div>
+                <div class="stat-card-body">
+                    <h2>15.000+</h2>
+                    <p>Alunos Ativos</p>
+                </div>
+            </div>
+
+            <div class="stat-card group-card">
+                <div class="stat-card-header">
+                    <div class="stat-icon-wrapper icon-indigo">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <span class="stat-badge">Conteúdo</span>
+                </div>
+                <div class="stat-card-body">
+                    <h2>120+</h2>
+                    <p>Cursos Online</p>
+                </div>
+            </div>
+
+            <div class="stat-card group-card">
+                <div class="stat-card-header">
+                    <div class="stat-icon-wrapper icon-emerald">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="stat-badge">Avaliação</span>
+                </div>
+                <div class="stat-card-body">
+                    <h2>98%</h2>
+                    <p>Satisfação Geral</p>
+                </div>
+            </div>
+
+            <div class="stat-card group-card">
+                <div class="stat-card-header">
+                    <div class="stat-icon-wrapper icon-amber">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <span class="stat-badge">Conclusão</span>
+                </div>
+                <div class="stat-card-body">
+                    <h2>500+</h2>
+                    <p>Profissionais Certificados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section class="categories">
+        <div class="blur-blob blob-left"></div>
+        <div class="blur-blob blob-right"></div>
+
+        <div class="categories-content">
+            <h2>Categorias Populares</h2>
+
+            <div class="category-grid">
+                <a href="cursos.html?categoria=desenvolvimento" class="category-card cat-programacao">
+                    <div class="category-icon-wrapper">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Programação</h3>
+                    <span class="category-link">Explorar <i class="fa-solid fa-arrow-right"></i></span>
                 </a>
 
-                <a href="cursos.html" class="btn-outline">
-                    Explorar Cursos
+                <a href="cursos.html?categoria=dados-ia" class="category-card cat-ia">
+                    <div class="category-icon-wrapper">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>Inteligência Artificial</h3>
+                    <span class="category-link">Explorar <i class="fa-solid fa-arrow-right"></i></span>
                 </a>
 
+                <a href="cursos.html?categoria=dados-ia" class="category-card cat-banco">
+                    <div class="category-icon-wrapper">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3>Banco de Dados</h3>
+                    <span class="category-link">Explorar <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <a href="cursos.html?categoria=design" class="category-card cat-design">
+                    <div class="category-icon-wrapper">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3>Design</h3>
+                    <span class="category-link">Explorar <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
             </div>
-
         </div>
-
     </section>
-
-    <!-- ESTATÍSTICAS -->
-
-    <section class="stats">
-
-        <div class="stat-card">
-            <h2>15.000+</h2>
-            <p>Alunos</p>
-        </div>
-
-        <div class="stat-card">
-            <h2>120+</h2>
-            <p>Cursos</p>
-        </div>
-
-        <div class="stat-card">
-            <h2>98%</h2>
-            <p>Satisfação</p>
-        </div>
-
-        <div class="stat-card">
-            <h2>500+</h2>
-            <p>Certificados</p>
-        </div>
-
-    </section>
-
-    <!-- CATEGORIAS -->
-
-    <section class="categories">
-
-        <h2>Categorias Populares</h2>
-
-        <div class="category-grid">
-
-            <div class="category-card">
-                <i class="fa-solid fa-code"></i>
-                <h3>Programação</h3>
-            </div>
-
-            <div class="category-card">
-                <i class="fa-solid fa-brain"></i>
-                <h3>Inteligência Artificial</h3>
-            </div>
-
-            <div class="category-card">
-                <i class="fa-solid fa-database"></i>
-                <h3>Banco de Dados</h3>
-            </div>
-
-            <div class="category-card">
-                <i class="fa-solid fa-palette"></i>
-                <h3>Design</h3>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- CURSOS -->
 
     <section class="courses">
+        <div class="blur-blob blob-center"></div>
 
-        <div class="section-title">
-            <h2>Cursos em Destaque</h2>
-            <p>Comece hoje sua jornada profissional.</p>
+        <div class="courses-content">
+            <div class="section-title">
+                <h2>Cursos em Destaque</h2>
+                <p>Comece hoje sua jornada profissional com os melhores conteúdos.</p>
+            </div>
+
+            <div class="course-grid">
+                
+                <div class="course-card">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-frontend">Frontend</span>
+                        <div class="course-icon-box">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9 (120 avaliações)</span>
+                        </div>
+                        <h3>HTML5 & CSS3 Avançado</h3>
+                        <p>Construa páginas web modernas, responsivas e com designs impressionantes do zero.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 40 horas</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">Acessar Curso <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-javascript">Desenvolvimento</span>
+                        <div class="course-icon-box">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <span class="rating-text">4.8 (85 avaliações)</span>
+                        </div>
+                        <h3>JavaScript Moderno (ES6+)</h3>
+                        <p>Domine a lógica de programação, manipulação do DOM, APIs e funções assíncronas.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 60 horas</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">Acessar Curso <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-python">Dados & IA</span>
+                        <div class="course-icon-box">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="rating-text">5.0 (210 avaliações)</span>
+                        </div>
+                        <h3>Python para Iniciantes</h3>
+                        <p>Aprenda a linguagem mais querida do mercado focando em automação e análise de dados.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 80 horas</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">Acessar Curso <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
         </div>
-
-        <div class="course-grid">
-
-            <div class="course-card">
-
-                <div class="course-image">
-                    <i class="fa-brands fa-html5"></i>
-                </div>
-
-                <div class="course-content">
-
-                    <h3>HTML & CSS Completo</h3>
-
-                    <p>
-                        Crie sites modernos e responsivos.
-                    </p>
-
-                    <div class="course-info">
-                        <span>40h</span>
-                        <span>Certificado</span>
-                    </div>
-
-                    <a href="curso.html" class="btn-course">
-                        Ver Curso
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="course-card">
-
-                <div class="course-image">
-                    <i class="fa-brands fa-js"></i>
-                </div>
-
-                <div class="course-content">
-
-                    <h3>JavaScript Moderno</h3>
-
-                    <p>
-                        Domine a linguagem da web.
-                    </p>
-
-                    <div class="course-info">
-                        <span>60h</span>
-                        <span>Certificado</span>
-                    </div>
-
-                    <a href="curso.html" class="btn-course">
-                        Ver Curso
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="course-card">
-
-                <div class="course-image">
-                    <i class="fa-brands fa-python"></i>
-                </div>
-
-                <div class="course-content">
-
-                    <h3>Python Profissional</h3>
-
-                    <p>
-                        Automação e desenvolvimento.
-                    </p>
-
-                    <div class="course-info">
-                        <span>80h</span>
-                        <span>Certificado</span>
-                    </div>
-
-                    <a href="curso.html" class="btn-course">
-                        Ver Curso
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
     </section>
-
-    <!-- SOBRE -->
-
-    <section class="about">
-
-        <div class="section-title">
-
-            <h2>Sobre o Inova Serrana</h2>
-
-            <p>
-                Nossa missão é democratizar o acesso
-                à educação tecnológica de qualidade.
-            </p>
-
-        </div>
-
-        <div class="about-grid">
-
-            <div class="about-card">
-                <h3>Missão</h3>
-                <p>Capacitar pessoas através da educação.</p>
-            </div>
-
-            <div class="about-card">
-                <h3>Visão</h3>
-                <p>Ser referência em ensino digital.</p>
-            </div>
-
-            <div class="about-card">
-                <h3>Valores</h3>
-                <p>Inovação, ética e inclusão.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- CTA -->
 
     <section class="cta">
-
         <h2>Pronto para começar?</h2>
-
-        <p>
-            Crie sua conta gratuitamente e tenha
-            acesso aos melhores cursos.
-        </p>
-
-        <a href="cadastro.html" class="btn-primary">
-            Criar Conta Gratuita
-        </a>
-
+        <p>Crie sua conta gratuitamente e tenha acesso aos melhores cursos.</p>
+        <a href="cadastro.html" class="btn-primary">Criar Conta Gratuita</a>
     </section>
 
-    <!-- FOOTER -->
-
     <footer>
-
-        <div class="footer-logo">
-            Inova Serrana
-        </div>
-
-        <p>
-            Transformando conhecimento em oportunidades.
-        </p>
+        <div class="footer-logo">Inova Serrana</div>
+        <p>Transformando conhecimento em oportunidades.</p>
 
         <div class="social">
-
             <i class="fab fa-instagram"></i>
             <i class="fab fa-facebook"></i>
             <i class="fab fa-linkedin"></i>
             <i class="fab fa-youtube"></i>
-
         </div>
 
-        <p class="copyright">
-            © 2026 Inova Serrana
-        </p>
-
+        <p class="copyright">© 2026 Inova Serrana</p>
     </footer>
 
     <script src="assets/js/app.js"></script>
-
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/smoke.js"></script>
 </body>
-
 </html>

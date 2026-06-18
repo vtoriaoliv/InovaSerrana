@@ -1,63 +1,73 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>Curso | Inova Serrana</title>
-
-<link rel="stylesheet"
-href="assets/css/style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso | Inova Serrana</title>
+    <link rel="stylesheet" href="assets/css/dist.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/darkmode.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
 </head>
-
 <body>
 
-<section class="course-banner">
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="assets/imagens/logo-inova.svg" alt="Inova Serrana" class="logo-img">
+        </a>
 
-<h1>HTML & CSS Completo</h1>
+        <nav class="navbar">
+            <a href="index.html">Início</a>
+            <a href="cursos.html" class="active">Cursos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </nav>
 
-<p>
+        <div class="header-actions">
+            <button id="theme-toggle" class="btn-theme-toggle" title="Alternar tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-primary">Criar Conta</a>
+        </div>
+    </header>
 
-Aprenda a criar sites modernos,
-responsivos e profissionais.
+    <section class="page-hero">
+        <div class="hero-container">
+            <h1>HTML5 & CSS3 Avançado</h1>
+            <p>Construa páginas web modernas, responsivas e com designs impressionantes do zero.</p>
+        </div>
+    </section>
 
-</p>
+    <main style="max-width:900px;margin:0 auto;padding:60px 20px;">
+        <div style="background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:40px;">
+            <h2 style="margin-bottom:20px;color:#020617;">Conteúdo Programático</h2>
+            <ul style="list-style:none;padding:0;margin-bottom:32px;">
+                <li style="padding:10px 0;border-bottom:1px solid #f1f5f9;color:#334155;"><i class="fa-solid fa-check" style="color:#2563eb;margin-right:10px;"></i> Introdução ao HTML5</li>
+                <li style="padding:10px 0;border-bottom:1px solid #f1f5f9;color:#334155;"><i class="fa-solid fa-check" style="color:#2563eb;margin-right:10px;"></i> Estrutura semântica de páginas</li>
+                <li style="padding:10px 0;border-bottom:1px solid #f1f5f9;color:#334155;"><i class="fa-solid fa-check" style="color:#2563eb;margin-right:10px;"></i> CSS Moderno e Flexbox</li>
+                <li style="padding:10px 0;border-bottom:1px solid #f1f5f9;color:#334155;"><i class="fa-solid fa-check" style="color:#2563eb;margin-right:10px;"></i> Grid Layout</li>
+                <li style="padding:10px 0;border-bottom:1px solid #f1f5f9;color:#334155;"><i class="fa-solid fa-check" style="color:#2563eb;margin-right:10px;"></i> Design Responsivo</li>
+                <li style="padding:10px 0;color:#334155;"><i class="fa-solid fa-check" style="color:#2563eb;margin-right:10px;"></i> Projeto Final</li>
+            </ul>
+            <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;">
+                <span style="color:#64748b;"><i class="fa-regular fa-clock"></i> 40 horas</span>
+                <span style="color:#64748b;"><i class="fa-solid fa-award"></i> Certificado incluso</span>
+            </div>
+            <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display:inline-flex;margin-top:24px;padding:14px 28px;text-decoration:none;border-radius:8px;">
+                Iniciar Curso <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left:8px;"></i>
+            </a>
+        </div>
+    </main>
 
-</section>
+    <footer>
+        <div class="footer-logo">Inova Serrana</div>
+        <p>Transformando conhecimento em oportunidades.</p>
+        <p class="copyright">© 2026 Inova Serrana</p>
+    </footer>
 
-<section class="course-details">
-
-<h2>Conteúdo Programático</h2>
-
-<ul>
-
-<li>Introdução ao HTML</li>
-
-<li>Estrutura de páginas</li>
-
-<li>CSS Moderno</li>
-
-<li>Flexbox</li>
-
-<li>Grid Layout</li>
-
-<li>Projeto Final</li>
-
-</ul>
-
-<button class="btn-primary">
-
-Iniciar Curso
-
-</button>
-
-</section>
-
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/auth.js"></script>
 </body>
-
 </html>

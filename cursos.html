@@ -1,81 +1,278 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>Cursos | Inova Serrana</title>
-
-<link rel="stylesheet" href="assets/css/style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - Inova Serrana</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/dist.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/cursos.css">
+    <link rel="stylesheet" href="assets/css/cadastro.css">
+    <link rel="stylesheet" href="assets/css/darkmode.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
-
 <body>
 
-<header class="page-header">
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="assets/imagens/Inova_100X150_260614_115255.pdf.png" alt="Inova Serrana Logo" class="logo-img">
+        </a>
 
-<h1>Nossos Cursos</h1>
+        <nav class="navbar">
+            <a href="index.html">Início</a>
+            <a href="cursos.html" class="active">Cursos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </nav>
 
-<input
-type="text"
-id="searchCourse"
-placeholder="Pesquisar curso..."
->
+        <div class="header-actions">
+            <button id="theme-toggle" class="btn-theme-toggle" title="Alternar tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-primary">Criar Conta</a>
+        </div>
+    </header>
 
-</header>
+    <section class="page-hero">
+        <div class="blur-blob blob-hero-1"></div>
+        <div class="blur-blob blob-hero-2"></div>
+        <div class="hero-container">
+            <h1>Nossos Cursos</h1>
+            <p>Explore trilhas de aprendizado completas e impulsione sua carreira na tecnologia.</p>
+        </div>
+    </section>
 
-<section class="course-grid">
+    <section class="filter-section">
+        <div class="filter-container">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="O que você quer aprender hoje?">
+            </div>
 
-<div class="course-card">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="desenvolvimento">Desenvolvimento</button>
+                <button class="filter-btn" data-filter="dados-ia">Dados & IA</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+        </div>
+    </section>
 
-<h3>HTML & CSS</h3>
+    <main class="courses-main-section">
+        <div class="courses-container">
+            <p class="no-results-msg" style="display:none;text-align:center;padding:40px;color:#64748b;font-size:16px;">
+                Nenhum curso encontrado para os filtros selecionados.
+            </p>
 
-<p>40 horas</p>
+            <div class="courses-page-grid">
 
-<a href="curso.html">
+                <div class="course-card" data-category="frontend">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-frontend">Frontend</span>
+                        <button class="btn-favorite" title="Favoritar curso">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="course-icon-box">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9 (120)</span>
+                        </div>
+                        <h3>HTML5 & CSS3 Avançado</h3>
+                        <p>Construa páginas web modernas, responsivas e com designs impressionantes do zero.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 40h</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">
+                            Acessar Curso <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
 
-Ver Curso
+                <div class="course-card" data-category="desenvolvimento">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-javascript">Desenvolvimento</span>
+                        <button class="btn-favorite" title="Favoritar curso">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="course-icon-box">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <span class="rating-text">4.8 (85)</span>
+                        </div>
+                        <h3>JavaScript Moderno (ES6+)</h3>
+                        <p>Domine a lógica de programação, manipulação do DOM, APIs e funções assíncronas.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 60h</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">
+                            Acessar Curso <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
 
-</a>
+                <div class="course-card" data-category="dados-ia">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-python">Dados & IA</span>
+                        <button class="btn-favorite" title="Favoritar curso">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="course-icon-box">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="rating-text">5.0 (210)</span>
+                        </div>
+                        <h3>Python para Iniciantes</h3>
+                        <p>Aprenda a linguagem mais querida do mercado focando em automação e análise de dados.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 80h</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">
+                            Acessar Curso <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
 
-</div>
+                <div class="course-card" data-category="design">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-design">Design</span>
+                        <button class="btn-favorite" title="Favoritar curso">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="course-icon-box">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.2 (43)</span>
+                        </div>
+                        <h3>Fundamentos de UI/UX</h3>
+                        <p>Crie interfaces atraentes, protótipos interativos no Figma e entenda a experiência do usuário.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 32h</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">
+                            Acessar Curso <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
 
-<div class="course-card">
+                <div class="course-card" data-category="desenvolvimento">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-javascript">Desenvolvimento</span>
+                        <button class="btn-favorite" title="Favoritar curso">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="course-icon-box">
+                            <i class="fa fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9 (156)</span>
+                        </div>
+                        <h3>C# e ASP.NET Core API</h3>
+                        <p>Desenvolva aplicações robustas no ecossistema .NET com arquitetura limpa e bancos SQL.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 90h</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">
+                            Acessar Curso <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
 
-<h3>JavaScript</h3>
+                <div class="course-card" data-category="dados-ia">
+                    <div class="course-image-wrapper">
+                        <span class="course-badge badge-python">Dados & IA</span>
+                        <button class="btn-favorite" title="Favoritar curso">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="course-icon-box">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <span class="rating-text">4.7 (92)</span>
+                        </div>
+                        <h3>Banco de Dados & SQL</h3>
+                        <p>Domine consultas complexas, joins, índices e modelagem relacional de dados.</p>
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 45h</span>
+                            <span><i class="fa-solid fa-award"></i> Certificado</span>
+                        </div>
+                        <a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer" class="btn-course">
+                            Acessar Curso <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
 
-<p>60 horas</p>
+            </div>
+        </div>
+    </main>
 
-<a href="curso.html">
-
-Ver Curso
-
-</a>
-
-</div>
-
-<div class="course-card">
-
-<h3>Python</h3>
-
-<p>80 horas</p>
-
-<a href="curso.html">
-
-Ver Curso
-
-</a>
-
-</div>
-
-</section>
-
-<script src="assets/js/cursos.js"></script>
-
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/cursos.js"></script>
 </body>
-
 </html>

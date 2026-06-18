@@ -1,0 +1,18 @@
+{
+  "name": "InovaSerrana",
+  "version": "1.0.0",
+  "description": "Portal municipal de educação digital - Inova Serrana",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/style.css -o ./assets/css/dist.css --watch",
+    "build": "tailwindcss -i ./assets/css/style.css -o ./assets/css/dist.css --minify"
+  },
+  "keywords": ["educacao", "cursos", "serrana"],
+  "author": "Prefeitura de Serrana",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.1",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.1"
+  }
+}

@@ -1,367 +1,408 @@
 /* ==========================================
    DARKMODE.CSS
-   INOVA SERRANA
+   INOVA SERRANA - ATUALIZADO (CURSOS, CADASTRO & SOBRE)
 ========================================== */
 
-body.dark{
-
-    background:#020617;
-    color:#f8fafc;
-
+body.dark {
+    background: #020617;
+    color: #f8fafc;
 }
 
-/* HEADER */
-
-body.dark .header{
-
-    background:rgba(15,23,42,.95);
-
-    border-bottom:1px solid rgba(255,255,255,.08);
-
+/* HEADER & NAVBAR (Alinhado com as telas e correções de vazamento) */
+body.dark .header {
+    background: rgba(15, 23, 42, .95) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
 }
 
-body.dark .navbar a{
-
-    color:#e2e8f0;
-
+body.dark .navbar a {
+    color: #e2e8f0;
 }
 
-body.dark .navbar a:hover{
-
-    color:#60a5fa;
-
+body.dark .navbar a:hover,
+body.dark .navbar a.active {
+    color: #60a5fa;
 }
 
-body.dark .logo{
-
-    color:#60a5fa;
-
+body.dark .logo {
+    color: #60a5fa;
 }
 
-/* BOTÕES */
-
-body.dark .btn-login{
-
-    color:#f8fafc;
-
+/* ==========================================
+   CORREÇÃO DO BOTÃO ALTERNADOR DE TEMA
+========================================== */
+.btn-theme-toggle,
+body.dark .btn-theme-toggle,
+body.dark #theme-toggle {
+    background: transparent !important; /* Remove o quadrado/sombra cinza de fundo */
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s ease;
 }
 
-body.dark .btn-primary{
-
-    background:#2563eb;
-
+/* Cor do ícone base no Modo Claro */
+.btn-theme-toggle i {
+    color: #64748b; /* Cor padrão acinzentada para a lua */
 }
 
-body.dark .btn-primary:hover{
-
-    background:#3b82f6;
-
+/* Alternância nativa do Ícone via CSS (Garante que nunca suma em nenhuma página) */
+body.dark .btn-theme-toggle i {
+    color: #f59e0b !important; /* Tom dourado/amarelo para o Sol */
 }
 
-body.dark #theme-toggle{
+/* Substitui dinamicamente o ícone da lua (FontAwesome) pelo sol no Modo Escuro */
+body.dark .btn-theme-toggle i.fa-moon::before,
+body.dark .btn-theme-toggle i.fa-regular::before {
+    content: "\f185" !important; /* Unicode do FontAwesome correspondente ao fa-sun */
+    font-weight: 900 !important; /* Força o estilo solid/preenchido do sol */
+}
 
-    background:#1e293b;
-    color:white;
+/* BOTÕES GERAIS */
+body.dark .btn-login {
+    color: #f8fafc;
+}
 
+body.dark .btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+body.dark .btn-primary:hover {
+    background: #3b82f6;
 }
 
 /* HERO */
-
-body.dark .hero{
-
-    background:
-        radial-gradient(circle at top left,#2563eb,transparent 40%),
-        radial-gradient(circle at bottom right,#4f46e5,transparent 40%),
+body.dark .hero,
+body.dark .page-hero {
+    background: 
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.4), transparent 40%),
+        radial-gradient(circle at bottom right, rgba(79, 70, 229, 0.3), transparent 40%),
         #020617;
-
 }
 
-/* ESTATÍSTICAS */
-
-body.dark .stats{
-
-    background:#0f172a;
-
+/* ===================================================
+   NOVA SEÇÃO DE CURSOS (ISOLAMENTO DE CLASSES)
+=================================================== */
+body.dark .filter-section,
+body.dark .courses-main-section {
+    background-color: #020617 !important; /* Força o fundo escuro apenas no modo dark */
 }
 
-body.dark .stat-card{
-
-    background:#1e293b;
-
-    color:white;
-
-    box-shadow:
-    0 15px 30px rgba(0,0,0,.3);
-
+/* Barra de Pesquisa */
+body.dark .search-box input {
+    background: #0f172a;
+    border-color: #334155;
+    color: #f8fafc;
 }
 
-body.dark .stat-card p{
-
-    color:#cbd5e1;
-
+body.dark .search-box input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.15);
 }
 
-/* CATEGORIAS */
-
-body.dark .categories{
-
-    background:#020617;
-
+body.dark .search-box i {
+    color: #94a3b8;
 }
 
-body.dark .category-card{
-
-    background:#1e293b;
-
-    color:white;
-
+/* Botões de Filtro/Categoria */
+body.dark .filter-btn {
+    background: #0f172a;
+    border-color: #334155;
+    color: #cbd5e1;
 }
 
-body.dark .category-card h3{
-
-    color:white;
-
+body.dark .filter-btn:hover {
+    border-color: #60a5fa;
+    color: #60a5fa;
 }
 
-/* CURSOS */
-
-body.dark .courses{
-
-    background:#0f172a;
-
+body.dark .filter-btn.active {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
 }
 
-body.dark .course-card{
-
-    background:#1e293b;
-
-    color:white;
-
+/* Cards de Curso */
+body.dark .course-card {
+    background: #1e293b;
+    border-color: #334155;
+    color: #ffffff;
 }
 
-body.dark .course-content p{
-
-    color:#cbd5e1;
-
+body.dark .course-card:hover {
+    border-color: #475569;
 }
 
-body.dark .course-info{
-
-    color:#cbd5e1;
-
+body.dark .course-body h3 {
+    color: #ffffff;
 }
 
-/* SOBRE */
-
-body.dark .about{
-
-    background:#020617;
-
+body.dark .course-body p {
+    color: #cbd5e1;
 }
 
-body.dark .about-card{
+body.dark .course-meta {
+    border-top-color: #334155;
+    color: #94a3b8;
+}
 
-    background:#1e293b;
+body.dark .rating-text {
+    color: #94a3b8;
+}
 
-    color:white;
+/* ===================================================
+   ESTATÍSTICAS, CATEGORIAS E SOBRE (PÁGINA INICIAL & INSTITUCIONAL)
+=================================================== */
+body.dark .stats {
+    background: #0f172a;
+}
 
+body.dark .stat-card {
+    background: #1e293b;
+    color: white;
+    box-shadow: 0 15px 30px rgba(0,0,0,.3);
+}
+
+body.dark .stat-card p {
+    color: #cbd5e1;
+}
+
+body.dark .categories {
+    background: #020617;
+}
+
+body.dark .category-card {
+    background: #1e293b;
+    color: white;
+}
+
+body.dark .category-card h3 {
+    color: white;
+}
+
+body.dark .courses {
+    background: #0f172a;
+}
+
+body.dark .course-content p {
+    color: #cbd5e1;
+}
+
+body.dark .course-info {
+    color: #cbd5e1;
+}
+
+body.dark .about {
+    background: #020617;
+}
+
+body.dark .about-card {
+    background: #1e293b;
+    color: white;
+}
+
+/* ===================================================
+   INTEGRAÇÃO EXCLUSIVA DA ÁREA DE SOBRE (PREFEITURA)
+=================================================== */
+body.dark .about-page,
+body.dark main.about-page {
+    background-color: #020617 !important;
+}
+
+body.dark .gov-badge {
+    background-color: rgba(96, 165, 250, 0.1) !important;
+    color: #60a5fa !important;
+}
+
+body.dark .about-intro h1 {
+    color: #ffffff !important;
+}
+
+body.dark .about-intro p {
+    color: #cbd5e1 !important;
+}
+
+body.dark .development-gallery .section-title h2 {
+    color: #ffffff !important;
+}
+
+body.dark .development-gallery .section-title p {
+    color: #94a3b8 !important;
+}
+
+body.dark .dev-card {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+}
+
+body.dark .dev-card:hover {
+    border-color: #475569 !important;
+}
+
+body.dark .dev-card-body h3 {
+    color: #ffffff !important;
+}
+
+body.dark .dev-card-body p {
+    color: #cbd5e1 !important;
 }
 
 /* FOOTER */
-
-body.dark footer{
-
-    background:#000814;
-
+body.dark footer {
+    background: #000814;
 }
 
-body.dark .social i:hover{
-
-    color:#60a5fa;
-
+body.dark .social i:hover {
+    color: #60a5fa;
 }
 
-/* FORMULÁRIOS */
+/* FORMULÁRIOS & AUTENTICAÇÃO (LOGIN / CADASTRO) */
+body.dark .auth-container {
+    background: #020617;
+}
 
-body.dark .form-container{
+body.dark .auth-card,
+body.dark .login-card,
+body.dark .register-card,
+body.dark .form-container {
+    background: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+}
 
-    background:#1e293b;
-
-    color:white;
-
+body.dark .auth-card h1,
+body.dark .login-title {
+    color: #ffffff;
 }
 
 body.dark input,
 body.dark textarea,
-body.dark select{
-
-    background:#0f172a;
-
-    color:white;
-
-    border:1px solid #334155;
-
+body.dark select {
+    background: #0f172a;
+    color: white;
+    border: 1px solid #334155;
 }
 
 body.dark input::placeholder,
-body.dark textarea::placeholder{
-
-    color:#94a3b8;
-
+body.dark textarea::placeholder {
+    color: #94a3b8;
 }
 
 body.dark input:focus,
-body.dark textarea:focus{
-
-    border-color:#60a5fa;
-
+body.dark textarea:focus {
+    border-color: #60a5fa;
 }
 
-/* LOGIN */
-
-body.dark .login-card{
-
-    background:#1e293b;
-
+/* ALERTA DE FAVORITOS (INTEGRAÇÃO) */
+body.dark .alerta-container {
+    background-color: rgba(37, 99, 235, 0.15);
+    border-color: rgba(37, 99, 235, 0.3);
 }
 
-body.dark .login-title{
-
-    color:white;
-
+body.dark .alerta-conteudo {
+    color: #dbeafe;
 }
 
-/* CADASTRO */
+body.dark .alerta-conteudo i,
+body.dark .alerta-conteudo a {
+    color: #60a5fa;
+}
 
-body.dark .register-card{
-
-    background:#1e293b;
-
+body.dark .alerta-conteudo a:hover {
+    color: #93c5fd;
 }
 
 /* DASHBOARD */
-
-body.dark .dashboard{
-
-    background:#020617;
-
+body.dark .dashboard {
+    background: #020617;
 }
 
-body.dark .sidebar{
-
-    background:#0f172a;
-
+body.dark .sidebar {
+    background: #0f172a;
 }
 
-body.dark .sidebar a{
-
-    color:#cbd5e1;
-
+body.dark .sidebar a {
+    color: #cbd5e1;
 }
 
-body.dark .sidebar a:hover{
-
-    background:#1e293b;
-
-    color:#60a5fa;
-
+body.dark .sidebar a:hover {
+    background: #1e293b;
+    color: #60a5fa;
 }
 
-body.dark .dashboard-card{
-
-    background:#1e293b;
-
-    color:white;
-
+body.dark .dashboard-card {
+    background: #1e293b;
+    color: white;
 }
 
-body.dark .dashboard-card p{
-
-    color:#cbd5e1;
-
+body.dark .dashboard-card p {
+    color: #cbd5e1;
 }
 
-/* PERFIL */
-
-body.dark .profile-card{
-
-    background:#1e293b;
-
+/* PERFIL & CERTIFICADOS */
+body.dark .profile-card {
+    background: #1e293b;
 }
 
-body.dark .profile-info{
-
-    color:white;
-
+body.dark .profile-info {
+    color: white;
 }
 
-/* CERTIFICADOS */
-
-body.dark .certificate-card{
-
-    background:#1e293b;
-
-    color:white;
-
+body.dark .certificate-card {
+    background: #1e293b;
+    color: white;
 }
 
 /* TABELAS */
-
-body.dark table{
-
-    background:#1e293b;
-
-    color:white;
-
+body.dark table {
+    background: #1e293b;
+    color: white;
 }
 
-body.dark th{
-
-    background:#0f172a;
-
+body.dark th {
+    background: #0f172a;
 }
 
-body.dark tr{
-
-    border-color:#334155;
-
+body.dark tr {
+    border-color: #334155;
 }
 
 /* SCROLLBAR */
-
-body.dark::-webkit-scrollbar{
-
-    width:10px;
-
+body.dark::-webkit-scrollbar {
+    width: 10px;
 }
 
-body.dark::-webkit-scrollbar-track{
-
-    background:#0f172a;
-
+body.dark::-webkit-scrollbar-track {
+    background: #0f172a;
 }
 
-body.dark::-webkit-scrollbar-thumb{
-
-    background:#2563eb;
-
-    border-radius:10px;
-
+body.dark::-webkit-scrollbar-thumb {
+    background: #2563eb;
+    border-radius: 10px;
 }
 
-/* TRANSIÇÕES */
-
+/* TRANSIÇÕES GERAIS CONTRA QUEBRAS VISUAIS */
 body,
+main,
+.about-page,
 .header,
 .course-card,
 .category-card,
 .about-card,
 .stat-card,
+.dev-card,
 footer,
 input,
 textarea,
-.sidebar{
-
-    transition:all .3s ease;
-
+.sidebar,
+.filter-section,
+.courses-main-section,
+.filter-btn,
+.btn-theme-toggle {
+    transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }

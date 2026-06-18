@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inova Serrana | Contato</title>
+
+    <link rel="stylesheet" href="assets/css/dist.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/cadastro.css">
+    <link rel="stylesheet" href="assets/css/darkmode.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        .contact-page {
+            padding: 120px 80px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .contact-info-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 32px;
+        }
+
+        .contact-info-card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #020617;
+        }
+
+        .contact-info-card p {
+            color: #64748b;
+            margin-bottom: 24px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item i {
+            font-size: 20px;
+            color: #2563eb;
+            margin-top: 2px;
+        }
+
+        .contact-item span {
+            color: #334155;
+            line-height: 1.5;
+        }
+
+        .contact-form-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 32px;
+        }
+
+        .contact-form-card h2 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            color: #020617;
+        }
+
+        .contact-form-card > p {
+            color: #64748b;
+            margin-bottom: 24px;
+        }
+
+        .page-title {
+            text-align: center;
+        }
+
+        .page-title h1 {
+            font-size: 36px;
+            color: #020617;
+            margin-bottom: 12px;
+        }
+
+        .page-title p {
+            color: #64748b;
+            font-size: 18px;
+        }
+
+        body.dark .contact-info-card,
+        body.dark .contact-form-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+
+        body.dark .contact-info-card h3,
+        body.dark .contact-form-card h2,
+        body.dark .page-title h1 {
+            color: #f8fafc;
+        }
+
+        body.dark .contact-item span {
+            color: #cbd5e1;
+        }
+
+        @media (max-width: 768px) {
+            .contact-page { padding: 100px 20px 60px; }
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="assets/imagens/Inova_100X150_260614_115255.pdf.png" alt="Inova Serrana" class="logo-img">
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Início</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html" class="active">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="theme-toggle" class="btn-theme-toggle" title="Alternar tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-primary">Criar Conta</a>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <div class="page-title">
+            <h1>Fale Conosco</h1>
+            <p>Estamos aqui para ajudar você em sua jornada de aprendizado.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info-card">
+                <h3>Informações de Contato</h3>
+                <p>Entre em contato conosco por um dos canais abaixo.</p>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>Rua Rio de Janeiro, Centro<br>Serrana - SP, CEP: 14150-000</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>suporte@inovaserrana.sp.gov.br</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>(16) 3987-0000</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Segunda a Sexta: 08h às 17h<br>Sábados: 08h às 12h</span>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <h2>Envie uma mensagem</h2>
+                <p>Preencha o formulário e responderemos o mais breve possível.</p>
+
+                <form id="contato-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="nome-contato">Nome</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="nome-contato" placeholder="Seu nome" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email-contato">E-mail</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" id="email-contato" placeholder="seuemail@exemplo.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-comment"></i>
+                            <textarea id="mensagem" rows="4" placeholder="Como podemos ajudar?" required
+                                style="width:100%;padding:12px 16px 12px 46px;border:1px solid #cbd5e1;border-radius:8px;font-family:inherit;font-size:15px;resize:vertical;"></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-block">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo">Inova Serrana</div>
+        <p>Transformando conhecimento em oportunidades.</p>
+        <div class="social">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+        <p class="copyright">© 2026 Inova Serrana</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+
+</html>

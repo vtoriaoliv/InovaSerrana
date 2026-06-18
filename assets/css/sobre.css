@@ -1,0 +1,559 @@
+/* ===================================================
+   ESTILIZAÇÃO DA PÁGINA SOBRE (PADRÃO VIBRANTE)
+=================================================== */
+
+.about-page {
+    position: relative;
+    background-color: #f8fafc;
+    padding-bottom: 80px;
+    overflow: hidden;
+}
+
+/* Novos Blobs Decorativos Coloridos */
+.about-page .blur-blob.blob-orange {
+    position: absolute;
+    top: -100px;
+    left: -150px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(251, 146, 60, 0.25) 0%, rgba(251, 146, 60, 0) 70%);
+}
+
+.about-page .blur-blob.blob-green {
+    position: absolute;
+    bottom: -100px;
+    right: -150px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.25) 0%, rgba(16, 185, 129, 0) 70%);
+}
+
+/* Destaques de Cor no Texto */
+.highlight-emerald {
+    color: #10b981;
+    font-weight: 800;
+}
+
+.highlight-blue {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+/* Bloco de Introdução Institucional (Vibrante) */
+.about-intro {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px 40px 20px;
+    text-align: center;
+}
+
+/* Novo Badge Totalmente Colorido */
+.gov-badge-color {
+    background-color: #2563eb;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+.about-intro h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #020617;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-intro p {
+    font-size: 18px;
+    color: #475569;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Galeria de Desenvolvimento (Cards & Icons Vibrantes) */
+.development-gallery {
+    max-width: 1200px;
+    margin: 60px auto 0 auto;
+    padding: 0 20px;
+}
+
+.development-gallery .section-title {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.development-gallery .section-title h2 {
+    font-size: 28px;
+    color: #020617;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.development-gallery .section-title p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Grid de Cards */
+.dev-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.dev-card {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Hovers Coloridos */
+.dev-card-orange:hover {
+    transform: translateY(-4px);
+    border-color: #fb923c;
+    box-shadow: 0 10px 20px -5px rgba(251, 146, 60, 0.15);
+}
+
+.dev-card-green:hover {
+    transform: translateY(-4px);
+    border-color: #10b981;
+    box-shadow: 0 10px 20px -5px rgba(16, 185, 129, 0.15);
+}
+
+.dev-card-amber:hover {
+    transform: translateY(-4px);
+    border-color: #f59e0b;
+    box-shadow: 0 10px 20px -5px rgba(245, 158, 11, 0.15);
+}
+
+/* Recipiente da Imagem */
+.dev-img-container {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.dev-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.dev-card:hover .dev-img {
+    transform: scale(1.06);
+}
+
+/* Badges Coloridos */
+.dev-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dev-badge-orange { background-color: #fb923c; }
+.dev-badge-green { background-color: #10b981; }
+.dev-badge-amber { background-color: #f59e0b; color: #020617; }
+
+/* Corpo do Card */
+.dev-card-body {
+    padding: 24px;
+}
+
+/* Novo Estilo de Blocos de Ícone Coloridos */
+.icon-block {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.block-orange { background-color: #fb923c; }
+.block-green { background-color: #10b981; }
+.block-amber { background-color: #f59e0b; }
+
+.dev-card-body h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #020617;
+    margin-bottom: 10px;
+}
+
+.dev-card-body p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* ===================================================
+   SEÇÃO ONDE ENCONTRAR (VIBRANTE)
+=================================================== */
+
+.find-us-section {
+    max-width: 1200px;
+    margin: 80px auto 0 auto;
+    padding: 0 20px;
+}
+
+.find-us-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+}
+
+/* Coluna de Informações (Novos Ícones Totalmente Coloridos) */
+.find-us-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 18px;
+    flex-shrink: 0;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Cores específicas para os blocos de contato */
+.info-blue .info-icon { background-color: #2563eb; }
+.info-emerald .info-icon { background-color: #10b981; }
+.info-amber .info-icon { background-color: #f59e0b; }
+
+.info-text h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #020617;
+    margin-bottom: 4px;
+}
+
+.info-text p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* Coluna do Mapa (Padrão) */
+.find-us-map {
+    width: 100%;
+    height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+@media (max-width: 768px) {
+    .find-us-container {
+        grid-template-columns: 1fr;
+        padding: 24px;
+        gap: 30px;
+    }
+    
+    .find-us-map {
+        height: 250px;
+    }
+}
+
+/* ===================================================
+   NOVO FOOTER PREMIUM REESTRUTURADO (SEM RÍSCO / CLEAN)
+=================================================== */
+
+.main-footer {
+    background-color: #0b1329; 
+    color: #94a3b8;
+    padding: 70px 0 0 0;
+    font-family: inherit;
+    position: relative;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Detalhe de luz sutil linear no topo do footer */
+.main-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(37, 99, 235, 0) 0%, #2563eb 50%, rgba(37, 99, 235, 0) 100%);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px 50px 24px;
+    display: grid;
+    /* Grid recalculado para 3 colunas fluídas após a remoção da institucional */
+    grid-template-columns: 1.5fr 1fr 1.8fr; 
+    gap: 48px;
+}
+
+/* Títulos das Colunas */
+.footer-column h3 {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+}
+
+/* Nova Animação Interativa: Linha surge de forma fluída no hover da coluna */
+.footer-column h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #2563eb, #10b981);
+    border-radius: 10px;
+    transition: width 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.footer-column:hover h3::after {
+    width: 100%;
+}
+
+/* Coluna da Marca */
+.footer-logos-wrapper {
+    margin-bottom: 24px;
+}
+
+.footer-logo-img {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 8px rgba(37, 99, 235, 0.2));
+}
+
+/* Redes Sociais - Apenas Instagram */
+.footer-social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #94a3b8;
+    border-radius: 12px;
+    font-size: 18px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    color: #ffffff;
+    transform: translateY(-4px);
+    background-color: #e1306c; 
+    box-shadow: 0 6px 20px rgba(225, 48, 108, 0.4); 
+    border-color: #e1306c;
+}
+
+/* Links de Navegação */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.2s ease;
+}
+
+.footer-links a i {
+    font-size: 9px;
+    color: #475569;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #3b82f6;
+}
+
+.footer-links a:hover i {
+    color: #3b82f6;
+    transform: translateX(4px);
+}
+
+/* Departamentos e Realização */
+.footer-gov-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-gov-info .gov-department {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    background: rgba(255, 255, 255, 0.01);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    padding: 12px;
+    border-radius: 14px;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.footer-gov-info .gov-department:hover {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.footer-image-placeholder {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    background-color: #1e293b; 
+    border: 1px dashed #475569; 
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.gov-placeholder-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 4px;
+}
+
+.footer-gov-info h4 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.footer-gov-info p {
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 0;
+}
+
+/* Créditos Inferiores */
+.footer-bottom {
+    background-color: #070b19;
+    padding: 24px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.footer-bottom-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.footer-bottom-container strong {
+    color: #cbd5e1;
+}
+
+.developer-credit {
+    background: linear-gradient(135deg, #3b82f6, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+}
+
+/* ===================================================
+   RESPONSIVIDADE AJUSTADA (3 COLUNAS)
+=================================================== */
+
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+    .footer-gov-info {
+        grid-column: span 2;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+    .footer-gov-info {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+    }
+    .footer-bottom-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
